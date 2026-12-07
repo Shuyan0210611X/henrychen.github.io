@@ -18,6 +18,13 @@ My work has been published in the <em>Review of Economic Studies</em>, <em>Ameri
 
 <h2 style="font-weight: 700;">News </h2>
 
+<p>[December 2026] I am delighted to have delivered a talk at 
+<strong>TEDx Shenzhen 2026</strong>, where I shared my research on how social media shapes mental health with a public audience, drawing on findings from my working paper 
+<a href="/files/social-media-antidepressant.pdf">
+  <strong>Social Media Exposure Raises Antidepressant Demand</strong>
+</a> and related work in progress.
+</p>
+
 <p>[May 2026] I am delighted to announce that my recent paper, 
 <a href="/files/trend20260102.pdf">
   <strong>Expectation and Confusion: Evidence and Theory</strong>
