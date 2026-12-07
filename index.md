@@ -4,7 +4,7 @@ layout: default
 
 
 
-<img class="full-width-image" src="/image/Image_20251211103036_70_508.jpg">
+<img class="full-width-image" src="/image/Image_20261207163247_69_2.jpg">
 
 ## About Me
 
