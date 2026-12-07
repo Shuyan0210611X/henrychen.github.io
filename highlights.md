@@ -4,6 +4,10 @@ permalink: /highlights/
 ---
 <h2 style="font-weight: 700;">Recent Highlights</h2>
 <p>
+  <strong>TEDx Shenzhen Talk (December 2026).</strong>
+  On December 6, 2026, I delivered a TEDx talk on the impact of social media on mental health and physical health, time allocation, and personal isolation, drawing on my recent work. I argue these issues become even more prominent when the economy is slowing down.
+</p>
+<p>
   <strong>Invited Seminar at Sveriges Riksbank (Swedish Central Bank), Stockholm (May 2026).</strong>
   In May 2026, I was invited to deliver a research seminar at Sveriges Riksbank in Stockholm, one of the world's most influential central banks.
   My talk presented recent findings on the dynamics of economic policymaking in China, drawing on discussions with central bank economists and researchers.
