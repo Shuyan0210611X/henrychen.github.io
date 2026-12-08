@@ -2,7 +2,7 @@
 layout: default
 permalink: /highlights/
 ---
-<h2 style="font-weight: 700;">Recent Highlights</h2>
+<h2 style="font-weight: 700;">Highlights</h2>
 <p>
   <strong>TEDx Shenzhen Talk (December 2026).</strong>
   On December 6, 2026, I delivered a TEDx talk on the impact of social media on mental health and physical health, time allocation, and personal isolation, drawing on my recent work. I argue these issues become even more prominent when the economy is slowing down.
