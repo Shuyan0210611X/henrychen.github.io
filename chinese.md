@@ -4,11 +4,11 @@ permalink: /chinese/
 ---
 ## 中文介绍
 
-我是香港大学经管学院经济学副教授，也是一名政治经济学家。我的研究关注信息摩擦如何塑造司法判决、新闻市场与政治危机，以及人们如何获取并利用信息来形成预期、配置注意力。我的研究兼顾实证与理论方法——在大规模数据上运用因果推断与机器学习，同时构建经济模型——具体方法的选择由研究问题决定。此外，我也关注制度变革带来的经济、政治与社会后果。
+陈衡教授是香港大学经管学院经济学副教授，研究领域涵盖宏观经济学与政治经济学。他主要研究信息摩擦如何塑造司法判决、新闻市场与政治危机，以及人们如何获取并利用信息来形成预期、配置注意力。他擅长运用微观层面的数据与经济模型，分析政策与改革带来的实际影响；其研究兼顾实证与理论方法——在大规模数据上运用因果推断与机器学习，同时构建经济模型——方法的选择由研究问题决定。他的论文发表于《Review of Economic Studies》《American Political Science Review》《American Economic Journal》《Economic Journal》《International Economic Review》《Journal of Public Economics》和《Journal of Economic Theory》等经济学与政治学领域的顶级期刊。美国经济学会与美国政治学会都曾将他的研究选入各自的公众推广项目，其研究也曾被《新闻周刊》、伦敦政经学院《商业评论》等媒体报道。加入香港大学之前，他在苏黎世大学获得经济学博士学位。
 
-我的论文发表于《Review of Economic Studies》《American Political Science Review》《American Economic Journal》《Economic Journal》《International Economic Review》《Journal of Public Economics》和《Journal of Economic Theory》等期刊。加入香港大学之前，我在苏黎世大学获得经济学博士学位。
+陈教授现任香港大学经管学院 EMBA 环球班项目主任，此前曾连续六年担任经济学硕士项目主任。他常年参与高管培训、工商管理博士（DBA）及工商管理硕士（MBA）项目的教学，深受学员喜爱，并于 2025 年获得经管学院颁发的 MBA 杰出教学奖。他现在是西南财经大学特聘光华讲席教授；2023 年至 2026 年，他曾担任香港大学中国经济研究所副所长。
 
-在学术之外，我的研究也在中国产生了广泛的影响，我经常受邀为企业家和公众演讲，同时也是一名 TEDx 演讲者。
+在学术探索之外，他也经常面向企业界、政策界和公众演讲，并多次受邀在国际货币基金组织、瑞典央行等国际机构，就中国的经济与政策发表观点。2026 年 1 月，他在无破年度企业家峰会上发表主旨演讲；同年 12 月，他登上 TEDx Shenzhen 的讲台发表演讲。
 
 ## 近期活动
 
